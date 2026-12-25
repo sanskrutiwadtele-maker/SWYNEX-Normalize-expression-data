@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,100000.0,100000.0,PASS,Python validation test
+T02,Missing or empty input,Missing or empty input values found.,Missing or empty input values found.,PASS,Python validation test
+T03,Constraint violation,Raw counts cannot be negative.,Raw counts cannot be negative.,PASS,Python validation test
